@@ -475,7 +475,7 @@ function ServiceCard() {
         },
         {
             id: "basic-pedicure",
-            service: "Basic Pedicure",
+            service: "Classic Pedicure",
             src: "/pictures/services-design.jpg" /* TEMP: replace with serv-basic-pedicure.webp */,
             description: "",
         },

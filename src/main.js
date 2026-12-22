@@ -543,6 +543,26 @@ function ServiceCard() {
         createCard(rightColumn, i);
     }
 
+    const booksyServiceVariants = {
+        "rubber-base": 17552058,
+        "rubber-base+russian-manicure": 17617641,
+        "polygel-full-set": 17552063,
+        "polygel-fill-in": 17552064,
+        "gel-x": 17552065,
+        "volcano-pedicure": 17552076,
+        "russian-manicure": 17552055,
+        "acrylic-full-set": 17552053,
+        "acrylic-fill-in": 17552060,
+        "builder-gel-full-set": 17552061,
+        "builder-gel-fill-in": 17552062,
+        "builder-gel+russian-manicure": 17811699,
+        "luxury-manicure": 18008179,
+        "basic-pedicure": 22791899,
+        "glow-collagen-pedicure": 17552069,
+        "jelly-pedicure": 17552073
+    };
+    const booksyProfile = "https://booksy.com/en-us/1405351_debh-nails_nail-salon_21078_louisville";
+
     const createModal = (serviceCard) => {
         // Overlay to close the modal
         const overlay = document.createElement('div');
@@ -575,6 +595,18 @@ function ServiceCard() {
         description.className = 'text-paragraph text-center my-2';
         description.textContent = serviceCard.description;
         textContainer.appendChild(description);
+        const serviceVariant = booksyServiceVariants[serviceCard.id];
+        const bookingLink = document.createElement('a');
+        bookingLink.href = serviceVariant
+            ? `${booksyProfile}?do=open-widget&variantId=${serviceVariant}#ba_s=jld_1`
+            : `${booksyProfile}#ba_s=sh_1`;
+        bookingLink.className = 'mx-auto my-4 inline-flex min-h-11 items-center justify-center rounded-full bg-white px-4 py-2 text-center text-sm font-semibold text-black focus-visible:outline-2 focus-visible:outline-offset-2';
+        bookingLink.textContent = serviceVariant ? 'Book This Service' : 'View Services on Booksy';
+        if (serviceVariant) {
+            bookingLink.setAttribute('aria-label', `Book ${serviceCard.service} on Booksy`);
+        }
+        bookingLink.addEventListener('click', (event) => event.stopPropagation());
+        textContainer.appendChild(bookingLink);
         modalDiv.appendChild(textContainer);
 
         overlay.appendChild(modal);

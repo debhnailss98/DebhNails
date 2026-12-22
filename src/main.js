@@ -403,13 +403,13 @@ function ServiceCard() {
         },
         {
             id: "polygel-fill-in",
-            service: "Polygel Fill In",
+            service: "Polygel Fill-in",
             src: "/pictures/serv-polygel-fill-in.webp",
             description: "falta foto",
         },
         {
             id: "gel-x",
-            service: "Gel-X",
+            service: "Gel X Extensions",
             src: "/pictures/serv-gel-x.jpg",
             description: "A full-cover, soft gel extension system that offers a lightweight, flexible, and natural-looking alternative to traditional enhancements. Quick to apply and gentle on natural nails, Gel-X provides flawless, long-lasting results with minimal filing or damage.",
         },
@@ -421,7 +421,7 @@ function ServiceCard() {
         },
         {
             id: "volcano-pedicure",
-            service: "Volcano Pedicure",
+            service: "Luxury Volcano Spa Pedicure",
             src: "/pictures/serv-volcano-pedicure.webp",
             description: "",
         },
@@ -445,7 +445,7 @@ function ServiceCard() {
         },
         {
             id: "acrylic-fill-in",
-            service: "Acrylic Fill In",
+            service: "Acrylic Fill-in",
             src: "/pictures/services-design.jpg" /* TEMP: replace with serv-acrylic-fill-in.webp */,
             description: "",
         },
@@ -457,13 +457,13 @@ function ServiceCard() {
         },
         {
             id: "builder-gel-fill-in",
-            service: "Builder Gel Fill In",
+            service: "Builder Gel Fill-in",
             src: "/pictures/services-design.jpg" /* TEMP: replace with serv-builder-gel-fill-in.jpg */,
             description: "",
         },
         {
             id: "builder-gel+russian-manicure",
-            service: "Builder Gel + Russian Manicure",
+            service: "Builder Gel Full Set + Russian Manicure",
             src: "/pictures/serv-builder-gel+russian-manicure.jpg",
             description: "",
         },
@@ -480,14 +480,14 @@ function ServiceCard() {
             description: "",
         },
         {
-            id: "detox-pedicure",
-            service: "Detox Pedicure",
+            id: "glow-collagen-pedicure",
+            service: "Glow Collagen Pedicure",
             src: "/pictures/services-design.jpg" /* TEMP: replace with serv-detox-pedicure.jpg */,
             description: "",
         },
         {
             id: "jelly-pedicure",
-            service: "Jelly Pedicure",
+            service: "Deluxe Jelly Pedicure",
             src: "/pictures/services-design.jpg" /* TEMP: replace with serv-jelly-pedicure.jpg */,
             description: "",
         }

@@ -386,112 +386,119 @@ function ServiceCard() {
         {
             id: "rubber-base",
             service: "Rubber Base",
-            src: "/pictures/serv-rubber-base.webp",
-            description: "A flexible, long-lasting base coat that strengthens your natural nails and helps prevent breakage. Perfect for added durability and a smooth, even surface before color application. Ideal for weak or brittle nails!",
+            src: "/pictures/service-menu-rubber-base.webp",
+            description: "A flexible gel base that adds light support to natural nails and gives them a smooth, even finish.",
         },
         {
             id: "rubber-base+russian-manicure",
             service: "Rubber Base + Russian Manicure",
-            src: "/pictures/serv-rubber-base+russian-manicure.jpg",
-            description: "",
+            src: "/pictures/service-menu-rubber-base-russian-manicure.webp",
+            description: "Detailed cuticle care paired with a flexible gel overlay on your natural nails.",
         },
         {
             id: "polygel-full-set",
             service: "Polygel Full Set",
-            src: "/pictures/serv-polygel-full-set.jpg",
-            description: "A hybrid nail enhancement that combines the strength of acrylic with the flexibility of gel. Lightweight, odorless, and easy to shape, Polygel is perfect for natural-looking extensions or overlays with long-lasting durability and comfort.",
+            src: "/pictures/service-menu-polygel-full-set.webp",
+            description: "A sculpted set that adds length and gives you the shape you want with a lightweight feel.",
         },
         {
             id: "polygel-fill-in",
             service: "Polygel Fill-in",
-            src: "/pictures/serv-polygel-fill-in.webp",
-            description: "falta foto",
+            src: "/pictures/service-menu-polygel-fill-in.webp",
+            description: "Refresh an existing polygel set by filling in new growth and rebalancing the shape.",
         },
         {
             id: "gel-x",
             service: "Gel X Extensions",
-            src: "/pictures/serv-gel-x.jpg",
-            description: "A full-cover, soft gel extension system that offers a lightweight, flexible, and natural-looking alternative to traditional enhancements. Quick to apply and gentle on natural nails, Gel-X provides flawless, long-lasting results with minimal filing or damage.",
+            src: "/pictures/service-menu-gel-x-extensions.webp",
+            description: "Full-cover soft gel tips that add length with a smooth, lightweight finish.",
         },
         {
             id: "nail-art",
             service: "Nail Art",
-            src: "/pictures/serv-nail-art.webp",
-            description: "",
+            src: "/pictures/service-menu-nail-art.webp",
+            description: "Add a personal touch with anything from minimalist accents to detailed custom designs.",
         },
         {
             id: "volcano-pedicure",
             service: "Luxury Volcano Spa Pedicure",
-            src: "/pictures/serv-volcano-pedicure.webp",
-            description: "",
+            src: "/pictures/service-menu-luxury-volcano-spa-pedicure.webp",
+            description: "A bubbling soak, sugar exfoliation and a collagen cream mask, followed by extra massage time for your feet and lower legs.",
         },
         {
             id: "french-manicure",
             service: "French Manicure",
-            src: "/pictures/serv-french-manicure.webp",
-            description: "A timeless and elegant style featuring a natural pink or nude base with crisp white tips. Perfect for a clean, classic look that suits any occasion.",
+            src: "/pictures/service-menu-french-manicure.webp",
+            description: "A sheer or neutral base with crisp white tips for a classic French finish.",
         },
         {
             id: "russian-manicure",
             service: "Russian Manicure",
-            src: "/pictures/serv-russian-manicure.jpg",
-            description: "A meticulous dry manicure technique that focuses on detailed cuticle work using an electric file. It results in a clean, polished appearance and longer-lasting nail enhancements, offering a refined and elegant finish.",
+            src: "/pictures/service-menu-russian-manicure.webp",
+            description: "A dry manicure focused on precise cuticle work and a neat finish around each nail.",
         },
         {
             id: "acrylic-full-set",
             service: "Acrylic Full Set",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-acrylic-full-set.webp */,
-            description: "A durable and versatile nail enhancement created by combining liquid monomer and powder polymer. Ideal for adding length, strength, and shape to natural nails, with a flawless finish that lasts for weeks.",
+            src: "/pictures/service-menu-acrylic-full-set.webp",
+            description: "A sculpted acrylic set that adds length and structure in your preferred shape.",
         },
         {
             id: "acrylic-fill-in",
             service: "Acrylic Fill-in",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-acrylic-fill-in.webp */,
-            description: "",
+            src: "/pictures/service-menu-acrylic-fill-in.webp",
+            description: "Fill in new growth and restore the shape and balance of your existing acrylic set.",
         },
         {
             id: "builder-gel-full-set",
             service: "Builder Gel Full Set",
-            src: "/pictures/serv-builder-gel-full-set.jpg",
-            description: "A lightweight and durable gel ideal for strengthening natural nails or creating extensions. Perfect for clients with weak or brittle nails, it offers a more flexible and natural feel compared to acrylic, while still providing long-lasting structure and a flawless finish.",
+            src: "/pictures/service-menu-builder-gel-full-set.webp",
+            description: "A structured builder gel set that adds support and creates a smooth, even finish.",
         },
         {
             id: "builder-gel-fill-in",
             service: "Builder Gel Fill-in",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-builder-gel-fill-in.jpg */,
-            description: "",
+            src: "/pictures/service-menu-builder-gel-fill-in.webp",
+            description: "Refresh your existing builder gel set by filling new growth and restoring its structure.",
         },
         {
             id: "builder-gel+russian-manicure",
             service: "Builder Gel Full Set + Russian Manicure",
-            src: "/pictures/serv-builder-gel+russian-manicure.jpg",
-            description: "",
+            src: "/pictures/service-menu-builder-gel-full-set-russian-manicure.webp",
+            description: "A structured builder gel set paired with detailed dry cuticle care.",
         },
         {
             id: "luxury-manicure",
             service: "Luxury Manicure",
-            src: "/pictures/serv-luxury-manicure.webp",
-            description: "Experience the ultiate in nail care with a meticulous Russian manicure and long-lasting gel polish. This deluxe treatmentalso includes exfoliation, a relaxing hand massage, a collagen mask, and a paraffin wax treatment for flawless, elegant hands",
+            src: "/pictures/service-menu-luxury-manicure.webp",
+            description: "A Russian manicure with gel polish, plus exfoliation, a hand massage, a collagen mask and paraffin wax.",
         },
         {
             id: "basic-pedicure",
             service: "Classic Pedicure",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-basic-pedicure.webp */,
-            description: "",
+            src: "/pictures/service-menu-classic-pedicure.webp",
+            description: "Start with a warm soak, then enjoy nail shaping, cuticle care, a light foot massage and polish.",
         },
         {
             id: "glow-collagen-pedicure",
             service: "Glow Collagen Pedicure",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-detox-pedicure.jpg */,
-            description: "",
+            src: "/pictures/service-menu-glow-collagen-pedicure.webp",
+            description: "A soak and exfoliation followed by a clay mask and moisturizing collagen socks, finished with polish.",
         },
         {
             id: "jelly-pedicure",
             service: "Deluxe Jelly Pedicure",
-            src: "/pictures/services-design.jpg" /* TEMP: replace with serv-jelly-pedicure.jpg */,
-            description: "",
+            src: "/pictures/service-menu-deluxe-jelly-pedicure.webp",
+            description: "A sea-salt soak, scrub and mask, followed by a hot stone massage with warm candle oil, paraffin wax and polish.",
         }
     ];
+
+    // Frame these two portrait originals in squares, without modifying the photos.
+    const squareServicePhotos = new Set(['french-manicure', 'luxury-manicure']);
+    const frameSquarePhoto = (img, sizes) => {
+        img.className = `block mx-auto aspect-square object-cover rounded-2xl ${sizes}`;
+        img.style.objectPosition = '50% 55%';
+    };
 
     const createCard = (column, index) => {
         const card = document.createElement('div');
@@ -503,6 +510,9 @@ function ServiceCard() {
         card.appendChild(imgContainer);
         const img = document.createElement('img');
         img.className = 'w-full h-full rounded-2xl object-cover';
+        if (squareServicePhotos.has(serviceCards[index].id)) {
+            frameSquarePhoto(img, 'w-full max-w-32 lg:max-w-52');
+        }
         img.src = serviceCards[index].src;
         img.alt = "Service image";
         imgContainer.appendChild(img);
@@ -548,6 +558,10 @@ function ServiceCard() {
         modalDiv.appendChild(imgContainer);
         const img = document.createElement('img');
         img.className = 'w-full h-full rounded-2xl object-cover';
+        if (squareServicePhotos.has(serviceCard.id)) {
+            imgContainer.className = 'w-full';
+            frameSquarePhoto(img, 'w-full max-w-96');
+        }
         img.src = serviceCard.src;
         img.alt = "Service image";
         imgContainer.appendChild(img);
